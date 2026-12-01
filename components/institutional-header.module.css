@@ -1,0 +1,30 @@
+/* Reference-matched top header, scoped: no changes to other sections. */
+.banner { background: #fff; border-bottom: 0; }
+.banner .inner {
+  display: grid; direction: rtl; grid-template-columns: 1fr 1.18fr .69fr;
+  align-items: center; gap: clamp(12px,2.5vw,34px);
+  min-height: 122px; justify-content: initial;
+}
+.brand { min-width:0; display:flex; align-items:center; justify-content:flex-start;
+  gap:15px; padding-left:25px; border-left:1px solid #cdd8d4; text-decoration:none;}
+.brandTitle { font-family: inherit; font-size:clamp(25px,2.6vw,37px); font-weight:950;
+ color:#00683a; letter-spacing:-.05em; line-height:1.4; white-space:nowrap; }
+.suppliedLogo { width:68px; height:35px; object-fit:contain; flex-shrink:0; }
+.slogan { font-size:clamp(17px,1.65vw,25px); font-weight:900; color:#006437;
+  white-space:normal; text-align:center; line-height:1.8; letter-spacing:-.04em; }
+.portraitGroup { display:flex; flex-direction:row; align-items:center; justify-content:flex-end;
+  gap:4px; min-width:0; }
+.portraits { display:block; width:min(150px,100%); height:81px; object-fit:contain; object-position:center bottom; }
+.flag { font-size:27px; line-height:1; }
+@media(max-width:1100px) {
+ .banner .inner {grid-template-columns:1fr 1.05fr .65fr;min-height:102px;gap:10px}
+ .brand {padding-left:12px;gap:7px}.brandTitle{font-size:21px}
+ .suppliedLogo{width:48px;height:27px}.slogan{font-size:16px}
+ .portraits{height:72px;width:100px}.flag{font-size:20px}
+}
+@media(max-width:700px) {
+ .banner .inner {grid-template-columns: 1fr minmax(0,1.5fr) .9fr; min-height:74px;gap:5px}
+ .brand{padding-left:6px;gap:3px}.brandTitle{font-size:12px;white-space:normal}
+ .suppliedLogo{width:30px;height:19px}.slogan{font-size:clamp(10px,2.7vw,15px);line-height:1.45}
+ .portraits{height:50px;width:62px}.flag{font-size:14px}
+}

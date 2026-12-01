@@ -1,0 +1,227 @@
+[
+  {
+    "title": "معاونت فناوری اطلاعات",
+    "departments": [
+      {
+        "name": "اداره کل توسعه بانکداری الکترونیک",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-توسعه-بانکداری-الکترونیک",
+        "slug": "unit-1-1"
+      },
+      {
+        "name": "اداره کل تامین و نظارت بر سامانه های نرم افزاری",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-نظارت-بر-سامانه-های-نرم-افزاری",
+        "slug": "unit-1-2"
+      },
+      {
+        "name": "اداره کل امنیت و زیرساخت",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-امنیت-و-زیرساخت",
+        "slug": "unit-1-3"
+      }
+    ]
+  },
+  {
+    "title": "معاونت سازمان و برنامه ریزی",
+    "departments": [
+      {
+        "name": "اداره کل برنامه ریزی، کنترل برنامه ها و پایش عملکرد  واحد ها",
+        "legacyUrl": "https://www.postbank.ir/354",
+        "slug": "unit-2-1"
+      },
+      {
+        "name": "اداره کل سازمان و بهبود روشها",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-سازمان-و-بهبود-روشها",
+        "slug": "unit-2-2"
+      }
+    ]
+  },
+  {
+    "title": "معاونت مالی و سرمایه گذاری",
+    "departments": [
+      {
+        "name": "اداره کل خزانه داری و نظامهای پرداخت",
+        "legacyUrl": "اداره-کل-خزانه-داری-و-نظامهای-پرداخت",
+        "slug": "unit-3-1"
+      },
+      {
+        "name": "اداره کل حسابداری و امور سهام",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حسابداری-و-امور-سهام",
+        "slug": "unit-3-2"
+      },
+      {
+        "name": "اداره کل آمار و بودجه",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-آمار-و-بودجه",
+        "slug": "unit-3-3"
+      }
+    ]
+  },
+  {
+    "title": "معاونت اعتباری و بین الملل",
+    "departments": [
+      {
+        "name": "اداره کل بررسی و نظارت بر طرح‌ها",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-بررسی-و- نظارت",
+        "slug": "unit-4-1"
+      },
+      {
+        "name": "اداره کل اعتبارات",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-اعتبارات",
+        "slug": "unit-4-2"
+      },
+      {
+        "name": "اداره کل امور بین‌الملل",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-امور-بین‌الملل",
+        "slug": "unit-4-3"
+      },
+      {
+        "name": "اداره کل پیگیری وصول مطالبات",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-پیگیری-وصول-مطالبات",
+        "slug": "unit-4-4"
+      },
+      {
+        "name": "اداره کل تامین مالی طرح‌های نوآورانه",
+        "legacyUrl": "https://www.postbank.ir/innovative",
+        "slug": "unit-4-5"
+      }
+    ]
+  },
+  {
+    "title": "معاونت توسعه سرمایه انسانی و پشتیبانی",
+    "departments": [
+      {
+        "name": "اداره کل آموزش و تحقیقات",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-آموزش",
+        "slug": "unit-5-1"
+      },
+      {
+        "name": "اداره کل سرمایه انسانی و رفاه",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-سرمایه-انسانی-و-رفاه",
+        "slug": "unit-5-2"
+      },
+      {
+        "name": "اداره کل پشتیبانی و املاک",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-پشتیبانی-و-املاک",
+        "slug": "unit-5-3"
+      }
+    ]
+  },
+  {
+    "title": "مدیریت امور بازرسی، نظارت و صیانت از مشتریان",
+    "departments": [
+      {
+        "name": "اداره کل بازرسی و نظارت",
+        "legacyUrl": "https://www.postbank.ir/305",
+        "slug": "unit-6-1"
+      },
+      {
+        "name": "اداره کل صیانت از مشتریان و سلامت اداری",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-صیانت-از-مشتریان-و-سلامت-اداری",
+        "slug": "unit-6-2"
+      }
+    ]
+  },
+  {
+    "title": "مدیریت امور استانها و مناطق",
+    "departments": [
+      {
+        "name": "اداره کل امور شعب",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-امور-شعب-و-مناطق-آزاد",
+        "slug": "unit-7-1"
+      },
+      {
+        "name": "اداره کل امور باجه‌های بانکی روستایی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-بانکداری-خرد-و-امور-باجه-ها",
+        "slug": "unit-7-2"
+      },
+      {
+        "name": "شعبه مستقل متمرکز (دیجیتال)",
+        "legacyUrl": "https://www.postbank.ir/شعبه-مستقل",
+        "slug": "unit-7-3"
+      }
+    ]
+  },
+  {
+    "title": "مدیریت امور بانکداری شرکتی و بازاریابی",
+    "departments": [
+      {
+        "name": "اداره کل بانکداری شرکتی و امور مشتریان حقوقی",
+        "legacyUrl": "https://www.postbank.ir/وحید-اصفهانی",
+        "slug": "unit-8-1"
+      },
+      {
+        "name": "اداره کل بازاریابی و امور مشتریان حقیقی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-بازاریابی",
+        "slug": "unit-8-2"
+      }
+    ]
+  },
+  {
+    "title": "مدیریت امور حراست",
+    "departments": [
+      {
+        "name": "اداره کل حفاظت پرسنلی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حفاظت-پرسنلی",
+        "slug": "unit-9-1"
+      },
+      {
+        "name": "اداره کل حفاظتIT و اسناد",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حفاظتit-و-اسناد",
+        "slug": "unit-9-2"
+      },
+      {
+        "name": "اداره کل حفاظت فیزیکی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حفاظت-فیزیکی",
+        "slug": "unit-9-3"
+      }
+    ]
+  },
+  {
+    "title": "ادارات مستقل ستادی",
+    "departments": [
+      {
+        "name": "اداره کل حوزه مدیریت",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حوزه-مدیریت",
+        "slug": "unit-10-1"
+      },
+      {
+        "name": "اداره کل حسابرسی داخلی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حسابرسی-داخلی",
+        "slug": "unit-10-2"
+      },
+      {
+        "name": "اداره کل حقوقی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-حقوقی",
+        "slug": "unit-10-3"
+      },
+      {
+        "name": "اداره کل روابط عمومی",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-روابط-عمومی",
+        "slug": "unit-10-4"
+      },
+      {
+        "name": "اداره کل مبارزه با پولشویی و تأمین مالی تروریسم",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-مبارزه-با-پولشویی",
+        "slug": "unit-10-5"
+      },
+      {
+        "name": "هسته گزینش",
+        "slug": "unit-10-8",
+        "legacyUrl": ""
+      },
+      {
+        "name": "اداره کل مدیریت ریسک",
+        "legacyUrl": "https://www.postbank.ir/اداره-کل-مدیریت-ریسک-و-تطبیق",
+        "slug": "unit-10-6"
+      },
+      {
+        "name": "اداره کل رعایت قوانین و مقررات (تطبیق)",
+        "legacyUrl": "https://www.postbank.ir/rules",
+        "slug": "unit-10-7"
+      },
+      {
+        "name": "حوزه مقاومت بسیج",
+        "slug": "unit-10-9",
+        "legacyUrl": ""
+      }
+    ]
+  }
+]

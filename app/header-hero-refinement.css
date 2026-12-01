@@ -1,0 +1,29 @@
+/* Header and first section only. Existing colorful cards + GSAP unaffected. */
+.institutional-banner{background:#fff;border-bottom:0}
+.institutional-banner .institutional-banner-inner{min-height:128px;display:grid;direction:rtl;grid-template-columns:minmax(220px,1fr) minmax(340px,1.4fr) minmax(145px,.75fr);gap:clamp(16px,3vw,44px);align-items:center}
+.institutional-banner .institutional-brand{display:flex;align-items:center;gap:12px;min-width:0;border-left:1px solid #d4dfda;padding-left:22px}
+.institutional-banner .institutional-brand img{height:92px;width:83px;object-fit:contain;flex-shrink:0}
+.institutional-banner .institutional-brand-name{display:block;color:#00643d;font-size:clamp(23px,2.5vw,34px);font-weight:950;letter-spacing:-.04em;white-space:nowrap}
+.institutional-banner .institutional-slogan{color:#00653e;font-weight:900;font-size:clamp(19px,2vw,29px);line-height:1.7;text-align:center}
+.institutional-banner .institutional-symbols{display:flex;direction:ltr;justify-content:flex-start;align-items:center;gap:7px}
+.institutional-banner .institutional-portraits{height:89px;width:139px;object-fit:contain;object-position:center bottom}
+.institutional-banner .institutional-flag{font-size:22px;line-height:1}
+.site-header{height:68px;background:#ffffffef;backdrop-filter:blur(15px);box-shadow:0 7px 21px #193e2b10;border:1px solid #e8efeb}
+.site-header .header-inner{gap:15px}.site-header .primary-nav{gap:clamp(10px,1.8vw,25px)}.site-header .nav-main-row a{font-weight:800}
+.pb-hero.pb-hero-refined{width:min(1440px,calc(100% - 28px));height:clamp(385px,37vw,550px);min-height:385px;margin:17px auto 0;border-radius:26px;box-shadow:0 17px 45px #17433d1a}
+.pb-hero-refined .pb-hero-photo{object-position:center center}
+.pb-hero-refined .pb-hero-gradient{background:linear-gradient(270deg,#073b43ed 0%,#124b55d6 28%,#1e61635c 53%,transparent 78%)}
+.pb-hero-refined .pb-hero-copy{justify-content:center;align-items:flex-start;padding-inline:28px 15px;padding-block:26px 50px}
+.pb-hero-refined .pb-hero-eyebrow{background:#ffffff21;border:1px solid #ffffff44;border-radius:24px;padding:5px 12px;font-size:12px}
+.pb-hero-refined .pb-hero-copy h1{line-height:1.36;font-weight:900;font-size:clamp(34px,4.3vw,62px);max-width:540px;text-shadow:0 4px 20px #002b2b3f}
+.pb-hero-refined .pb-hero-copy p{font-size:clamp(13px,1.3vw,18px);max-width:440px}
+.pb-hero-refined .pb-hero-main-link{background:#fafffb;color:#00633e;border:1px solid #b9e1c7}
+.pb-hero-refined .pb-hero-secondary-link{border:1px solid #ebfff9c2;color:white;background:#18494480}
+.pb-hero-refined .pb-hero-slide.is-active .pb-hero-copy>*{animation:pbHeroEnter .75s both}
+.pb-hero-refined .pb-hero-slide.is-active .pb-hero-copy>:nth-child(2){animation-delay:.09s}
+.pb-hero-refined .pb-hero-slide.is-active .pb-hero-copy>:nth-child(3){animation-delay:.15s}
+.pb-hero-refined .pb-hero-slide.is-active .pb-hero-copy>:nth-child(4){animation-delay:.23s}
+@keyframes pbHeroEnter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1100px){.institutional-banner .institutional-banner-inner{grid-template-columns:1fr 1.2fr auto;min-height:100px;gap:12px}.institutional-banner .institutional-brand img{width:62px;height:74px}.institutional-banner .institutional-brand-name{font-size:21px}.institutional-banner .institutional-slogan{font-size:18px}.institutional-banner .institutional-portraits{width:108px;height:72px}}
+@media(max-width:700px){.institutional-banner .institutional-banner-inner{grid-template-columns:auto minmax(0,1fr) auto;min-height:76px;gap:7px}.institutional-banner .institutional-brand{padding-left:6px;gap:5px}.institutional-banner .institutional-brand img{width:45px;height:56px}.institutional-banner .institutional-brand-name{display:none}.institutional-banner .institutional-slogan{font-size:clamp(11px,3.05vw,17px);line-height:1.7}.institutional-banner .institutional-portraits{width:61px;height:53px}.institutional-banner .institutional-flag{font-size:14px}.pb-hero.pb-hero-refined{min-height:460px;height:460px;border-radius:20px}.pb-hero-refined .pb-hero-gradient{background:linear-gradient(0deg,#073a3df7 0%,#0d4a51d9 42%,transparent 85%)}.pb-hero-refined .pb-hero-copy{justify-content:flex-end;padding:24px 26px 72px}.pb-hero-refined .pb-hero-copy h1{font-size:35px}}
+@media(prefers-reduced-motion:reduce){.pb-hero-refined .pb-hero-slide.is-active .pb-hero-copy>*{animation:none}}

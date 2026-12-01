@@ -1,0 +1,13 @@
+CHANGED/ADDED:
+MIGRATION_STAGE5.md
+app/page.tsx
+components/news/news-media-card.tsx
+components/shared/content-card.tsx
+components/shared/content-text.tsx
+components/shared/section-heading.tsx
+components/shared/action-link.tsx
+app/news/page.tsx
+app/news/[slug]/page.tsx
+features/news/components/home-news-card.tsx
+REMOVED:
+components/shared/legacy-section-heading.tsx
